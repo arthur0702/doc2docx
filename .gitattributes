@@ -1,0 +1,2 @@
+# .bat 必須保持 CRLF 換行，否則 cmd.exe 可能找不到標籤
+*.bat -text
