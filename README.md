@@ -6,7 +6,7 @@
 
 ![圖形介面](docs/screenshot.png)
 
-> **目前狀態**：LibreOffice 引擎已實際轉檔測試；Microsoft Word 引擎只以模擬物件驗證過流程，尚未在真實的 Word 上驗證。詳見[測試狀態](#測試狀態)。
+> **目前狀態**：Microsoft Word 引擎已在 Windows 上實測，LibreOffice 引擎已在 Linux 上實測。詳見[測試狀態](#測試狀態)。
 >
 > 本專案的程式碼與文件由 AI 產生，詳見 [AI 產生聲明](#ai-產生聲明)。
 >
@@ -135,11 +135,12 @@ docs/screenshot.png  介面截圖（Linux 環境，Windows 外觀略有不同）
 |---|---|
 | LibreOffice 引擎：中文、表格、圖片、頁首頁尾、相對連結、損毀檔 | 已在 Linux 實際轉檔測試 |
 | 圖形介面：加入、轉換、略過、覆寫、停止、關閉 | 已在 Linux 測試 |
-| `doc2docx.bat`：啟動、中文與空白路徑、找不到 Python | 已在 Wine 測試，尚未在真正的 Windows 上測試 |
-| `doc2docx.bat`：自動安裝 `pywin32` | 尚未測試 |
-| Microsoft Word 引擎 | 只以模擬物件驗證流程，尚未在真實的 Word 上測試 |
+| `doc2docx.bat`：啟動、自動安裝 `pywin32` | 已在 Windows 實測（2026-12-15） |
+| `doc2docx.bat`：中文與空白路徑、找不到 Python | 已在 Wine 測試 |
+| Microsoft Word 引擎：由圖形介面轉檔 | 已在 Windows 實測（2026-12-15） |
+| Microsoft Word 引擎：密碼保護、Word 中途當掉 | 只以模擬物件驗證流程 |
 
-第一次使用請先試轉幾份有代表性的文件，確認結果後再處理整批。
+Windows 實測由專案擁有者進行，並未涵蓋所有文件類型。第一次使用請先試轉幾份有代表性的文件，確認結果後再處理整批。
 
 ## 已知限制
 
